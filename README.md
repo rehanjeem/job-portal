@@ -1,5 +1,7 @@
 # Job Portal (Demo)
 
+![Screenshot](screenshot.png)
+
 Job search, application form and an employer page to post jobs and read applications.
 
 **Tech:** PHP 8, MySQL/MariaDB, PDO prepared statements, CSRF protection, hashed admin password.
